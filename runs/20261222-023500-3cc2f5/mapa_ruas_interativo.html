@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d1aecf9683745a93c13ca97d701f80af {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d1aecf9683745a93c13ca97d701f80af" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d1aecf9683745a93c13ca97d701f80af = L.map(
+                "map_d1aecf9683745a93c13ca97d701f80af",
+                {
+                    center: [-21.78339368, -46.58038284],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_1d476a1397905a4c0e34c690de66ede4 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_1d476a1397905a4c0e34c690de66ede4.addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            var circle_marker_e6955b70ecec34abb92f66fe37c4d513 = L.circleMarker(
+                [-21.7924110937687, -46.5871383676521],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_e6955b70ecec34abb92f66fe37c4d513.bindTooltip(
+                `<div>
+                     Poços de Caldas #1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2cfd70ef63d2bdbe9aee3cf8db726780 = L.circleMarker(
+                [-21.7832795018422, -46.5602531455468],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_2cfd70ef63d2bdbe9aee3cf8db726780.bindTooltip(
+                `<div>
+                     Poços de Caldas #2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_50ece798df2a23ff3e719058e0cb97ba = L.circleMarker(
+                [-21.7846822269371, -46.5732605695773],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_50ece798df2a23ff3e719058e0cb97ba.bindTooltip(
+                `<div>
+                     Poços de Caldas #3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b78f029d142d10dd83d1023675c927f4 = L.circleMarker(
+                [-21.7965130438939, -46.5391879032172],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_b78f029d142d10dd83d1023675c927f4.bindTooltip(
+                `<div>
+                     Poços de Caldas #4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4937d9c49d87397d5e8fbb84f5fc83a1 = L.circleMarker(
+                [-21.7832236881539, -46.6059155455461],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_4937d9c49d87397d5e8fbb84f5fc83a1.bindTooltip(
+                `<div>
+                     Poços de Caldas #5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_810e3ca1259cab8368a5aa96d02c1ae4 = L.circleMarker(
+                [-21.8080072038843, -46.5478232032172],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_810e3ca1259cab8368a5aa96d02c1ae4.bindTooltip(
+                `<div>
+                     Poços de Caldas #6
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d8b06757dca3d49e8951969f4402d94e = L.circleMarker(
+                [-21.808932800224, -46.5485022878741],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_d8b06757dca3d49e8951969f4402d94e.bindTooltip(
+                `<div>
+                     Poços de Caldas #7
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_96b801a96330ff4e70f485d9eb697f83 = L.circleMarker(
+                [-21.7907635981054, -46.5731455455467],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_96b801a96330ff4e70f485d9eb697f83.bindTooltip(
+                `<div>
+                     Poços de Caldas #8
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_31160a175cf52a0006e97dfafe726c93 = L.circleMarker(
+                [-21.7922706138087, -46.5710405897245],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_31160a175cf52a0006e97dfafe726c93.bindTooltip(
+                `<div>
+                     Poços de Caldas #9
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dbd6ba14b762d4fa18615ca27d61faad = L.circleMarker(
+                [-21.8028868141118, -46.586796430203],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_dbd6ba14b762d4fa18615ca27d61faad.bindTooltip(
+                `<div>
+                     Poços de Caldas #10
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e916f32dad625ba01adf59a3b39c8054 = L.circleMarker(
+                [-21.801774265513, -46.573507677043],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_e916f32dad625ba01adf59a3b39c8054.bindTooltip(
+                `<div>
+                     Poços de Caldas #11
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9dee476c7cd2806f4ea490e7a381638d = L.circleMarker(
+                [-21.8026673979456, -46.5656445185617],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_9dee476c7cd2806f4ea490e7a381638d.bindTooltip(
+                `<div>
+                     Poços de Caldas #12
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2fcde12869f62b7668e4651242559021 = L.circleMarker(
+                [-21.7938406881299, -46.5928530891519],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_2fcde12869f62b7668e4651242559021.bindTooltip(
+                `<div>
+                     Poços de Caldas #13
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c390e447d961554a8981515a5dc8d803 = L.circleMarker(
+                [-21.7971202153008, -46.5596876032175],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_c390e447d961554a8981515a5dc8d803.bindTooltip(
+                `<div>
+                     Poços de Caldas #14
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c3dc8b42339efad8db9ff5779110a6a1 = L.circleMarker(
+                [-21.7918630131852, -46.5883962455466],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_c3dc8b42339efad8db9ff5779110a6a1.bindTooltip(
+                `<div>
+                     Poços de Caldas #15
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f94d5282b2beff5ba916929219ae2702 = L.circleMarker(
+                [-21.7914943612206, -46.5971015436956],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_f94d5282b2beff5ba916929219ae2702.bindTooltip(
+                `<div>
+                     Poços de Caldas #16
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8b8677735c6b2aadb05bdc198a86a8f5 = L.circleMarker(
+                [-21.7831882016765, -46.5407141058796],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_8b8677735c6b2aadb05bdc198a86a8f5.bindTooltip(
+                `<div>
+                     Poços de Caldas #17
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ff4706a562a8e5335b6b357cd0cd27d2 = L.circleMarker(
+                [-21.797621683635, -46.5727389328619],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_ff4706a562a8e5335b6b357cd0cd27d2.bindTooltip(
+                `<div>
+                     Poços de Caldas #18
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_af29054d1cd260ccc1f9729a6709952a = L.circleMarker(
+                [-21.7920126, -46.6002648],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_af29054d1cd260ccc1f9729a6709952a.bindTooltip(
+                `<div>
+                     Poços de Caldas #19
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9f227bdb67d21e9df5dd36b0e54204ea = L.circleMarker(
+                [-21.7901529196915, -46.6056385040257],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_9f227bdb67d21e9df5dd36b0e54204ea.bindTooltip(
+                `<div>
+                     Poços de Caldas #20
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_17d7dc1b0956596bfcba732c83181a37 = L.circleMarker(
+                [-21.789367753914, -46.5409571374356],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_17d7dc1b0956596bfcba732c83181a37.bindTooltip(
+                `<div>
+                     Poços de Caldas #21
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_255613d9306279e78df31131271ad62b = L.circleMarker(
+                [-21.79803821435, -46.509283871954],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_255613d9306279e78df31131271ad62b.bindTooltip(
+                `<div>
+                     Poços de Caldas #22
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fa9c746772553bb5dc2c612c2051fbda = L.circleMarker(
+                [-21.7902988841176, -46.5608661328617],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_fa9c746772553bb5dc2c612c2051fbda.bindTooltip(
+                `<div>
+                     Poços de Caldas #23
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e37041be919c70ea1c0e724597e578d0 = L.circleMarker(
+                [-21.8115813292953, -46.4889338058791],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_e37041be919c70ea1c0e724597e578d0.bindTooltip(
+                `<div>
+                     Poços de Caldas #24
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0e4489b3d5543ed69d17bffce393aba1 = L.circleMarker(
+                [-21.830305, -46.580363],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_0e4489b3d5543ed69d17bffce393aba1.bindTooltip(
+                `<div>
+                     Poços de Caldas #25
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4953b5fea77d06d7e7f92e3a7b29bda2 = L.circleMarker(
+                [-21.787905, -46.586727],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_4953b5fea77d06d7e7f92e3a7b29bda2.bindTooltip(
+                `<div>
+                     Poços de Caldas #26
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ed718ed9071ee08464e87eaa42281eba = L.circleMarker(
+                [-21.804067, -46.548971],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_ed718ed9071ee08464e87eaa42281eba.bindTooltip(
+                `<div>
+                     Poços de Caldas #27
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c6904c1fd01c9572ed15b90b478fe8ec = L.circleMarker(
+                [-21.800573, -46.572594],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_c6904c1fd01c9572ed15b90b478fe8ec.bindTooltip(
+                `<div>
+                     Poços de Caldas #28
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ab29813c3d3225cfb6a7078eed8ba065 = L.circleMarker(
+                [-21.791136, -46.534809],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_ab29813c3d3225cfb6a7078eed8ba065.bindTooltip(
+                `<div>
+                     Poços de Caldas #29
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d0c59f8dd7132aff400c2ad073c12fce = L.circleMarker(
+                [-21.809666, -46.586492],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_d0c59f8dd7132aff400c2ad073c12fce.bindTooltip(
+                `<div>
+                     Poços de Caldas #30
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3fb84d2ecffd9fe8d5fe348eb6b563dc = L.circleMarker(
+                [-21.779085, -46.556374],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_3fb84d2ecffd9fe8d5fe348eb6b563dc.bindTooltip(
+                `<div>
+                     Poços de Caldas #31
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_35b3211debbe22145b90ae82845bcaf7 = L.circleMarker(
+                [-21.810558, -46.587466],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_35b3211debbe22145b90ae82845bcaf7.bindTooltip(
+                `<div>
+                     Poços de Caldas #32
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ec65bd929988dfa0cd944dd647707497 = L.circleMarker(
+                [-21.78061, -46.560097],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_ec65bd929988dfa0cd944dd647707497.bindTooltip(
+                `<div>
+                     Poços de Caldas #33
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f25c8395a9816ae59a4c62624c62f3d4 = L.circleMarker(
+                [-21.793175, -46.587415],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_f25c8395a9816ae59a4c62624c62f3d4.bindTooltip(
+                `<div>
+                     Poços de Caldas #34
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_03a1c0794a189da3423239998a448975 = L.circleMarker(
+                [-21.812884, -46.587914],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_03a1c0794a189da3423239998a448975.bindTooltip(
+                `<div>
+                     Poços de Caldas #35
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_312bd9f841befa9a5d4ff2b652cbb979 = L.circleMarker(
+                [-21.806423, -46.53985],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_312bd9f841befa9a5d4ff2b652cbb979.bindTooltip(
+                `<div>
+                     Poços de Caldas #36
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_24c584a7abf3bfcb78354ca9d3e3d300 = L.circleMarker(
+                [-21.807688, -46.498342],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_24c584a7abf3bfcb78354ca9d3e3d300.bindTooltip(
+                `<div>
+                     Poços de Caldas #37
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_94190d26922dab3dfca40f701293dd73 = L.circleMarker(
+                [-21.8188539158748, -46.5668990616972],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_94190d26922dab3dfca40f701293dd73.bindTooltip(
+                `<div>
+                     Poços de Caldas #38
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f12f15c1cf98bd829a69deb4196d4da8 = L.circleMarker(
+                [-21.811525, -46.547281],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_f12f15c1cf98bd829a69deb4196d4da8.bindTooltip(
+                `<div>
+                     Poços de Caldas #39
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_761cbfa720d0f4e491a2f3c65728db9b = L.circleMarker(
+                [-21.805394, -46.5745],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_761cbfa720d0f4e491a2f3c65728db9b.bindTooltip(
+                `<div>
+                     Poços de Caldas #40
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_385eabe8dd43cdb70550e010c21d90b9 = L.circleMarker(
+                [-21.7828557249177, -46.5805180590393],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_385eabe8dd43cdb70550e010c21d90b9.bindTooltip(
+                `<div>
+                     Poços de Caldas #41
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3aaf76e50a3b290a2c8028ede7815419 = L.circleMarker(
+                [-21.7837063141755, -46.5800022455454],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_3aaf76e50a3b290a2c8028ede7815419.bindTooltip(
+                `<div>
+                     Poços de Caldas #42
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_086f5341f30c726c1bb834c91ae333de = L.circleMarker(
+                [-21.7838247262641, -46.5831696119316],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_086f5341f30c726c1bb834c91ae333de.bindTooltip(
+                `<div>
+                     Poços de Caldas #43
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_df8feaa217ab8aff6a110832476765fe = L.circleMarker(
+                [-21.7838180501686, -46.5817884320539],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_df8feaa217ab8aff6a110832476765fe.bindTooltip(
+                `<div>
+                     Poços de Caldas #44
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dcf0649bb020898221917512d7577e2e = L.circleMarker(
+                [-21.7834563528563, -46.5836536387817],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            circle_marker_dcf0649bb020898221917512d7577e2e.bindTooltip(
+                `<div>
+                     Poços de Caldas #45
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_ff5ca5088465fe748685f8ed5db02af4 = L.marker(
+                [-21.78339368, -46.58038284],
+                {
+}
+            ).addTo(map_d1aecf9683745a93c13ca97d701f80af);
+        
+    
+            var icon_9d6fa7e6883ebf090f14995ac1fbbb06 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_ff5ca5088465fe748685f8ed5db02af4.bindTooltip(
+                `<div>
+                     Bem Avaliado
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ff5ca5088465fe748685f8ed5db02af4.setIcon(icon_9d6fa7e6883ebf090f14995ac1fbbb06);
+            
+</script>
+</html>
